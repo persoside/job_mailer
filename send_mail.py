@@ -83,7 +83,6 @@ def send_email(
             server.starttls()
             server.login(smtp_user, smtp_pass)
             server.send_message(msg)
-            
         logger.info(f"Email sent successfully to {to_addr}")
         return True
         
@@ -97,12 +96,10 @@ def send_email(
 
 def generate_for_post(job_post_text: str, output_dir: str, base_name: str) -> str:
     """Generate a cover letter for a job posting.
-    
     Args:
         job_post_text: The job posting text
         output_dir: Directory to save the generated letter
-        base_name: Base name for the output file
-        
+        base_name: Base name for the output file     
     Returns:
         str: Path to the generated letter
     """

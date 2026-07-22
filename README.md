@@ -2,8 +2,8 @@
 
 ## Overview
 
-- **Script D (`pdf_extract_emails.py`)**: Extracts emails from one or more PDFs and writes a `contacts.csv` compatible with `send_mail.py`.
-- **Streamlit App (`streamlit_app.py`)**: Web UI to upload PDFs or URLs, extract and filter emails by field, upload CV and template, enter SMTP creds, and send emails with custom subject and body.
+- **ScriptD (`pdf_extract_emails.py`)**: Extracts emails from one or more PDFs and writes a `contacts.csv` compatible with `send_mail.py`.
+- **Streamlit_App (`streamlit_app.py`)**: Web UI to upload PDFs or URLs, extract and filter emails by field, upload CV and template, enter SMTP creds, and send emails with custom subject and body.
 
 ## Legal and Ethical Notes
 
@@ -16,8 +16,8 @@ job-mailer/
 ├─ README.md
 ├─ requirements.txt
 ├─ templates/
-│  └─ lettre_template.docx  # Placeholder (ignored by Git)
-│  └─ cv.pdf                # Placeholder (ignored by Git)
+│   └─ lettre_template.docx  # Placeholder (ignored by Git)
+│   └─ cv.pdf                # Placeholder (ignored by Git)
 ├─ send_mail.py
 ├─ pdf_extract_emails.py
 └─ streamlit_app.py
@@ -41,11 +41,11 @@ streamlit run streamlit_app.py
 ```
 In the sidebar:
 - Upload files (PDF, DOCX, CSV, XLSX) and/or paste URLs.
-- Choose field (Data/AI, Cybersecurity, Dev) and optional extra keywords.
+- Choose field (Data/AI, Cybersecurity, Dev) and optional extra         keywords.
 - Upload your CV (PDF) and template (PDF).
 - Enter `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `FROM_NAME`.
 - Provide an email subject and body (job description is optional and will be appended to the body).
-- Click "Extract emails" then "Send emails now" (start with Dry run).
+- Click "Extract_emails" then "Send emails now" (start with Dry run).
 
 ### PDF to contacts CSV (if your data comes via PDFs)
 ```
